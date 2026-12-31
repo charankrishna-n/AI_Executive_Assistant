@@ -6,6 +6,7 @@ function createPool(): Pool {
   const host = process.env.DB_HOST;
   const database = process.env.DB_NAME;
   const port = Number(process.env.DB_PORT) || 6543;
+  // Supabase requires SSL but uses a self-signed cert on the pooler — rejectUnauthorized must be false
   const ssl = process.env.DB_SSL === 'true' ? { rejectUnauthorized: false } : false;
 
   if (!user || !host || !database) {
