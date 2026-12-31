@@ -1,0 +1,17 @@
+{
+  "name": "ai-executive-assistant",
+  "version": "1.0.0",
+  "description": "AI Executive Assistant - Intelligent Voice-Driven Productivity System",
+  "private": true,
+  "scripts": {
+    "backend:dev": "npm run dev --prefix backend",
+    "backend:build": "npm run build --prefix backend",
+    "web:dev": "npm run dev --prefix frontend/web",
+    "web:build": "npm run build --prefix frontend/web",
+    "mobile:start": "npm run start --prefix frontend/mobile",
+    "install:all": "npm install --prefix backend && npm install --prefix frontend/web && npm install --prefix frontend/mobile"
+  },
+  "dependencies": {
+    "@googleapis/calendar": "^20.2.0"
+  }
+}
