@@ -141,7 +141,7 @@ Before running the application:
 ## Development Phases
 
 - [x] **Phase 1** — Foundation: monorepo structure, backend API, web dashboard shell, mobile scaffold
-- [ ] **Phase 2** — Database schema and migrations
+- [x] **Phase 2** — Database schema and migrations
 - [ ] **Phase 3** — Authentication (JWT + Google OAuth)
 - [ ] **Phase 4** — Email module (Gmail API)
 - [ ] **Phase 5** — Calendar module (Google Calendar API)
