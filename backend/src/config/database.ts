@@ -31,8 +31,9 @@ pool.on('error', (err) => {
 });
 
 export const checkDatabaseConnection = async (): Promise<boolean> => {
-  const client = await pool.connect();
+  let client;
   try {
+    client = await pool.connect();
     const res = await client.query('SELECT NOW() as now');
     console.log(`[DB] Connected — server time: ${res.rows[0].now}`);
     return true;
@@ -40,7 +41,7 @@ export const checkDatabaseConnection = async (): Promise<boolean> => {
     console.error(`[DB] Connection failed: ${err.code ?? err.message}`);
     return false;
   } finally {
-    client.release();
+    client?.release();
   }
 };
 
